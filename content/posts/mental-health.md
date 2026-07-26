@@ -56,8 +56,18 @@ When I feel like I'm ready, I will probably not be doing software development fo
 
 ## Goals 
 
-My goals for the end of 2027 are as follows:
-- Stop making stupid mistakes. I want to be able to finish a task fully without missing or skipping a step. One way to do this is to make a plan for everything you do, and only do *that* thing. Nothing else.
-- Be proud of what I deliver. I need to figure out why I keep getting demotivated at work. Is it me? Is it the work? What work *can* I do in this state? What state do I need to do the work I want?
-- Find stability. I already have friends/family going for me, so that is nice. I still need a stable job, and obviously I do not want to become a burden to my surroundings.
-- I think to gain stability I will need to gain work discipline. I am not sure how I will get this. When my mind is a bit more clear, I will do my best to gain this work discipline myself.
+~~My goals for the end of 2027 are as follows:~~
+- ~~Stop making stupid mistakes. I want to be able to finish a task fully without missing or skipping a step. One way to do this is to make a plan for everything you do, and only do *that* thing. Nothing else.~~
+- ~~Be proud of what I deliver. I need to figure out why I keep getting demotivated at work. Is it me? Is it the work? What work *can* I do in this state? What state do I need to do the work I want?~~
+- ~~Find stability. I already have friends/family going for me, so that is nice. I still need a stable job, and obviously I do not want to become a burden to my surroundings.~~
+- ~~I think to gain stability I will need to gain work discipline. I am not sure how I will get this. When my mind is a bit more clear, I will do my best to gain this work discipline myself.~~
+
+Edit: after reading and pondering some responses on HN, I realized that these goals have mostly just been internal punishment. This is no way to set myself up for a better life. I've reworded them accordingly:
+
+- Stop relying on internal brainpower (whether im depressed or are ND) will certainly fail (it has). External checklists are step one, but there's much more I can do.
+- I am fueled on motivation, so that's what I need. Since I have none right now, I will respect my energy capacity and do the responsible thing. I'm giving myself permission *not* to work.
+- Adding to that, since the fight-or-flight issue will take a year at least, I shall focus on that, and only do low-stake personal projects.
+
+I've went ahead and done a [small project for myself in Rust](https://codeberg.org/ramones/rubiks-rs/settings). It's not done, but there's also no deadlines.
+
+I have to learn to accept that I've hit my limits without any tools or support systems. Admitting is the first step. Getting off the treadmill is the right thing to do (sorry for the cheese).
