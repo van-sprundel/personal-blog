@@ -168,11 +168,11 @@ hr {
     <div class="container">
         <div class="header">
             <h1>Ramon van Sprundel</h1>
-            <p>Full Stack Developer (TypeScript/Angular)</p>
+            <p>Rust / Backend Engineer</p>
             <div class="contact-info">
                 <div class="contact-item">
                     <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-                    Delft, NL
+                    Goes, NL
                 </div>
                 <div class="contact-item">
                     <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
@@ -189,7 +189,7 @@ hr {
             </div>
         </div>
         <div class="section">
-            <p class="secondary">Full stack developer with production experience in TypeScript, Angular, React, Node, and GraphQL. Built monitoring dashboards with Prometheus/Grafana at scale. Comfortable across the stack from type-safe APIs to frontend performance.</p>
+            <p class="secondary">Backend engineer, writing Rust since 2021 with merged patches in sudo-rs, coreutils, ntpd-rs and Zed. At work I build typed APIs and the monitoring and CI around them. I release my own projects under AGPL or MIT and host them on Codeberg.</p>
         </div>
         <div class="section">
             <h2>Education</h2>
@@ -202,7 +202,7 @@ hr {
                         
                     </div>
                         <div class="item-date">
-                            2019-12-31
+                            2020-09-01
                              - 2024-07-30
                             
                             
@@ -220,25 +220,52 @@ hr {
                 <div class="item">
                     <div class="item-container">
                     <div>
-                        <div class="item-title">Teifi Digital, Full Stack Developer</div>
+                        <div class="item-title">Odeva, Founder / Software Engineer</div>
                         
                         
                     </div>
                         <div class="item-date">
-                            2024-08-28
+                            2026-03-02
                             
                             
                             
                         </div>
                     </div>
                     <div class="item-details">
-                        <p>Solutioned multiple Shopify apps as a platinum partner using modern TypeScript full-stack architecture.</p>
+                        <p>Independent consultancy: government SaaS tooling and B2B internal tooling.</p>
                         
                             <ul>
-                                    <li>Built B2B + D2C apps using TypeScript, Express, React, GraphQL, and oRPC</li>
-                                    <li>Implemented apps from scratch with type-safe APIs via oRPC and GraphQL, serving dozens of Shopify Stores in Canada</li>
-                                    <li>Added GraphQL query cost tracking to identify and optimize expensive queries across apps</li>
-                                    <li>Maintained internal tools with comprehensive Prometheus monitoring across all apps, Grafana dashboards, and Sentry error tracking</li>
+                                    <li>Build and operate internal tooling and government SaaS integrations, released as open source where the client allows</li>
+                                    <li>Maintain a tax conformance kit covering multiple EU jurisdictions</li>
+                                    <li>Support legacy migrations and scaling work for B2B clients</li>
+                                    <li>Contribute upstream to the free software projects the work depends on</li>
+                            </ul>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-container">
+                    <div>
+                        <div class="item-title">Teifi Digital, Full Stack Developer</div>
+                        
+                        
+                    </div>
+                        <div class="item-date">
+                            2024-08-28
+                             - 2026-01-31
+                            
+                            
+                        </div>
+                    </div>
+                    <div class="item-details">
+                        <p>Designed and shipped Shopify applications for a platinum partner on a modern TypeScript stack.</p>
+                        
+                            <ul>
+                                    <li>Built a multi-provider sync service that normalised each provider&#x27;s data into one ordered event stream of create, update and delete operations</li>
+                                    <li>Rewrote Shopify extensions from TypeScript to Rust when they were too slow to fit the runtime limit</li>
+                                    <li>Built B2B and D2C applications on TypeScript, Express, React, GraphQL and oRPC, serving dozens of Shopify stores</li>
+                                    <li>Designed type-safe API layers from scratch with oRPC and GraphQL, keeping the client/server contract checked at compile time</li>
+                                    <li>Added GraphQL query cost tracking to find and cut expensive queries across the app portfolio</li>
+                                    <li>Ran the observability stack: Prometheus metrics, Grafana dashboards and Sentry error tracking across all services</li>
                             </ul>
                     </div>
                 </div>
@@ -257,11 +284,12 @@ hr {
                         </div>
                     </div>
                     <div class="item-details">
-                        <p>Solutioned a Monitoring and Alerting Dashboard.</p>
+                        <p>Designed and delivered a monitoring and alerting dashboard for a private bank.</p>
                         
                             <ul>
-                                    <li>Helped migrate their monitoring tool to Azure by building a Prometheus monitoring tool that listened to MSMQ.</li>
-                                    <li>Helped improve security in regards of on-cloud apps</li>
+                                    <li>Built a custom Prometheus exporter for MSMQ statistics, designed to survive the planned on-premise to Azure migration</li>
+                                    <li>Got the system through the bank&#x27;s security review and into production, which meant a lot of convincing across teams in a closed environment</li>
+                                    <li>Reviewed and improved the security of the cloud-hosted components</li>
                             </ul>
                     </div>
                 </div>
@@ -280,69 +308,12 @@ hr {
                         </div>
                     </div>
                     <div class="item-details">
-                        <p>Developing a Task Management Dashboard using Symfony and Angular</p>
+                        <p>Developed a task management dashboard for a reservation system using Symfony and Angular.</p>
                         
                             <ul>
-                                    <li>Solutioned and implemented their CI/CD in Jenkins</li>
-                                    <li>Implemented a task board PWA app with offline support for staff members of customers to use.</li>
+                                    <li>Designed and implemented the CI/CD pipeline in Jenkins</li>
+                                    <li>Built an offline-capable task board PWA used by customer staff on site</li>
                             </ul>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-container">
-                    <div>
-                        <div class="item-title">PostNL, Mail Processor</div>
-                        
-                        
-                    </div>
-                        <div class="item-date">
-                            2021-10-31
-                             - 2022-06-30
-                            
-                            
-                        </div>
-                    </div>
-                    <div class="item-details">
-                        <p>Part-time Mail Splitting</p>
-                        
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-container">
-                    <div>
-                        <div class="item-title">Zes, Repair Technician</div>
-                        
-                        
-                    </div>
-                        <div class="item-date">
-                            2018-02-28
-                             - 2020-06-30
-                            
-                            
-                        </div>
-                    </div>
-                    <div class="item-details">
-                        <p>Part-time phone screen repair</p>
-                        
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-container">
-                    <div>
-                        <div class="item-title">GLS, Distributor</div>
-                        
-                        
-                    </div>
-                        <div class="item-date">
-                            2017-06-30
-                             - 2018-01-31
-                            
-                            
-                        </div>
-                    </div>
-                    <div class="item-details">
-                        <p>Part-time mail splitting</p>
-                        
                     </div>
                 </div>
         </div>
@@ -352,12 +323,12 @@ hr {
                 <div class="item">
                     <div class="item-container">
                     <div>
-                        <div class="item-title">Iron Condor</div>
+                        <div class="item-title">Open source contributions: Rust systems software</div>
                         
                         
                     </div>
                         <div class="item-date">
-                            2024-06-09
+                            2024-08-01
                             
                             
                             
@@ -365,7 +336,61 @@ hr {
                     </div>
                     <div class="item-details">
                         
-                        <p>Iron Condor strategy tested using Barter and AlphaVantage</p>
+                        <p>Merged patches to Rust reimplementations of core Unix tooling.</p>
+                            <ul>
+                                    <li>sudo-rs: regression test for a SIGTTOU deadlock; newtypes for the user/group interface layer</li>
+                                    <li>coreutils: correct df handling of binfmt_misc dummy filesystems</li>
+                                    <li>ntpd-rs: pedantic lint pass across the codebase</li>
+                                    <li>cargo-minify: support for detecting dead code inside inline modules</li>
+                            </ul>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-container">
+                    <div>
+                        <div class="item-title">Open source contributions: Zed editor</div>
+                        
+                        
+                    </div>
+                        <div class="item-date">
+                            2025-11-01
+                            
+                            
+                            
+                        </div>
+                    </div>
+                    <div class="item-details">
+                        
+                        <p>Four merged patches to Zed, a large Rust codebase, touching the git UI, vim emulation, LSP inlay hints and remote SSH projects. Was part of the Feature Guild contributor team while it ran.</p>
+                            <ul>
+                                    <li>git: optimistic pending state for entries while staging, removing a visible UI stall</li>
+                                    <li>Fixed inlay hint placement and an off-by-one in remote SSH server indexing</li>
+                                    <li>vim: fixed yank-around-paragraph dropping a trailing newline</li>
+                            </ul>
+                    </div>
+                </div>
+                <div class="item">
+                    <div class="item-container">
+                    <div>
+                        <div class="item-title">Partijgedrag</div>
+                        
+                        
+                    </div>
+                        <div class="item-date">
+                            2025-07-07
+                            
+                            
+                            
+                        </div>
+                    </div>
+                    <div class="item-details">
+                        
+                        <p>Web application that shows how parties in the Dutch parliament vote. It ingests the Tweede Kamer OData feed, categorises motions, and serves a voting advice tool. Ships as a single Go binary with systemd units. AGPL-3.0, developed on Codeberg.</p>
+                            <ul>
+                                    <li>Rebuilt from an earlier TypeScript version into one self-hostable binary</li>
+                                    <li>Server-rendered UI, PostgreSQL, incremental sync and ingestion pipelines</li>
+                                    <li>Live at partijgedrag.nl</li>
+                            </ul>
                     </div>
                 </div>
                 <div class="item">
@@ -384,70 +409,7 @@ hr {
                     </div>
                     <div class="item-details">
                         
-                        <p>The JSON Resume CLI tool that rendered this resume.</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-container">
-                    <div>
-                        <div class="item-title">Visus</div>
-                        
-                        
-                    </div>
-                        <div class="item-date">
-                            2024-02-01
-                             - 2024-07-29
-                            
-                            
-                        </div>
-                    </div>
-                    <div class="item-details">
-                        
-                        <p>A Monitoring and Alerting Dashboard for on-premise servers at Van Lanschot Kempen, including insights in their Message Queues.</p>
-                            <ul>
-                                    <li>Graduate Internship</li>
-                            </ul>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-container">
-                    <div>
-                        <div class="item-title">Steam Marketplace</div>
-                        
-                        
-                    </div>
-                        <div class="item-date">
-                            2023-09-01
-                             - 2024-12-03
-                            
-                            
-                        </div>
-                    </div>
-                    <div class="item-details">
-                        
-                        <p>A Fullstack Client-side web application, including authentication and authorization.</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-container">
-                    <div>
-                        <div class="item-title">Recratasks</div>
-                        
-                        
-                    </div>
-                        <div class="item-date">
-                            2022-09-01
-                             - 2023-01-28
-                            
-                            
-                        </div>
-                    </div>
-                    <div class="item-details">
-                        
-                        <p>A tasks dashboard for the Reservation System at Recranet.</p>
-                            <ul>
-                                    <li>Entree Internship</li>
-                            </ul>
+                        <p>JSON Resume CLI in Rust; renders this document. MIT licensed, maintained with issues labelled for first-time contributors.</p>
                     </div>
                 </div>
                 <div class="item">
@@ -466,26 +428,7 @@ hr {
                     </div>
                     <div class="item-details">
                         
-                        <p>A Chess engine written in Rust.</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-container">
-                    <div>
-                        <div class="item-title">Toy Compiler</div>
-                        
-                        
-                    </div>
-                        <div class="item-date">
-                            2021-11-09
-                             - 2021-11-17
-                            
-                            
-                        </div>
-                    </div>
-                    <div class="item-details">
-                        
-                        <p>A Frontend compiler written in Rust.</p>
+                        <p>Chess engine written in Rust: move generation, board representation and search, with a benchmark suite.</p>
                     </div>
                 </div>
                 <div class="item">
@@ -504,68 +447,26 @@ hr {
                     </div>
                     <div class="item-details">
                         
-                        <p>A minimal browser renderer written in Rust.</p>
+                        <p>Minimal browser engine in Rust: HTML/CSS parsing, style resolution, layout and painting via glutin.</p>
                     </div>
                 </div>
                 <div class="item">
                     <div class="item-container">
                     <div>
-                        <div class="item-title">Animal Shelter</div>
+                        <div class="item-title">Visus</div>
                         
                         
                     </div>
                         <div class="item-date">
-                            2021-09-01
-                             - 2022-02-01
+                            2024-02-01
+                             - 2024-07-29
                             
                             
                         </div>
                     </div>
                     <div class="item-details">
                         
-                        <p>A Fullstack Server-side web application, including authentication and authorization.</p>
-                    </div>
-                </div>
-                <div class="item">
-                    <div class="item-container">
-                    <div>
-                        <div class="item-title">Rust-based OS</div>
-                        
-                        
-                    </div>
-                        <div class="item-date">
-                            2021-01-31
-                             - 2021-04-28
-                            
-                            
-                        </div>
-                    </div>
-                    <div class="item-details">
-                        
-                        <p>A small operating system written in Rust. I was still learning Rust at the time.</p>
-                    </div>
-                </div>
-        </div>
-        <div class="section">
-            <h2>Certificates</h2>
-            <hr>
-                <div class="item">
-                    <div class="item-container">
-                    <div>
-                        <div class="item-title">EFSET English Certificate 60/100 (B2 Upper immediate)</div>
-                        
-                        
-                    </div>
-                        <div class="item-date">
-                            
-                            
-                            
-                            
-                        </div>
-                    </div>
-                    <div class="item-details">
-                        
-                        
+                        <p>Monitoring and alerting dashboard for on-premise servers at Van Lanschot Kempen, including message queue insight. Graduate thesis project.</p>
                     </div>
                 </div>
         </div>
@@ -574,47 +475,39 @@ hr {
             <hr>
                 <div class="item">
                     <span class="item-title">Dutch:</span>
-                    <span class="secondary">Native Speaker</span>
+                    <span class="secondary">Native speaker</span>
                 </div>
                 <div class="item">
                     <span class="item-title">English:</span>
-                    <span class="secondary">Fluent Speaker</span>
+                    <span class="secondary">Professional working proficiency</span>
                 </div>
         </div>
         <div class="section">
             <h2>Skills</h2>
             <hr>
                 <div class="item">
+                    <span class="item-title">Rust:</span>
+                    <span class="secondary">[Tokio, Serde, Axum, Clap, Criterion, unsafe / FFI, cargo workspaces]</span>
+                </div>
+                <div class="item">
+                    <span class="item-title">Backend &amp; APIs:</span>
+                    <span class="secondary">[REST, GraphQL, oRPC, Go, Node.js, TypeScript, Symfony, ASP.NET]</span>
+                </div>
+                <div class="item">
+                    <span class="item-title">Testing &amp; CI:</span>
+                    <span class="secondary">[TDD, Integration &amp; regression testing, GitHub Actions, Jenkins, Forgejo Actions, Docker]</span>
+                </div>
+                <div class="item">
+                    <span class="item-title">Operations &amp; Observability:</span>
+                    <span class="secondary">[Prometheus, Grafana, Sentry, systemd, Linux, Kubernetes, Azure]</span>
+                </div>
+                <div class="item">
+                    <span class="item-title">Data:</span>
+                    <span class="secondary">[PostgreSQL, SQL, MongoDB]</span>
+                </div>
+                <div class="item">
                     <span class="item-title">Frontend:</span>
-                    <span class="secondary">[TypeScript, Angular, React, RxJS, TailwindCSS, SCSS]</span>
-                </div>
-                <div class="item">
-                    <span class="item-title">Backend:</span>
-                    <span class="secondary">[Node.js, TypeScript, Express, ASP.NET, Symfony]</span>
-                </div>
-                <div class="item">
-                    <span class="item-title">RPC &amp; APIs:</span>
-                    <span class="secondary">[GraphQL, oRPC, REST]</span>
-                </div>
-                <div class="item">
-                    <span class="item-title">DevOps &amp; Monitoring:</span>
-                    <span class="secondary">[Prometheus, Grafana, Sentry, Docker, Kubernetes, Azure, Jenkins, Github Actions]</span>
-                </div>
-                <div class="item">
-                    <span class="item-title">Database:</span>
-                    <span class="secondary">[PostgreSQL, SQL, MongoDB, Neo4j]</span>
-                </div>
-                <div class="item">
-                    <span class="item-title">Systems Programming:</span>
-                    <span class="secondary">[Rust, C++]</span>
-                </div>
-                <div class="item">
-                    <span class="item-title">Software Design:</span>
-                    <span class="secondary">[Git, Scrum, TDD, Architecture]</span>
-                </div>
-                <div class="item">
-                    <span class="item-title">Mobile Development:</span>
-                    <span class="secondary">[Android, Flutter, Kotlin]</span>
+                    <span class="secondary">[TypeScript, React, Angular, RxJS, TailwindCSS, SCSS]</span>
                 </div>
         </div>
     </div>
